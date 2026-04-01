@@ -1,0 +1,155 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Spartan', sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1110px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .top-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 60px;
+      align-items: center;
+    }
+
+    .intro-text h1 {
+      font-size: 48px;
+      color: hsl(300, 43%, 22%);
+      line-height: 1.1;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .intro-text p {
+      color: hsl(303, 10%, 53%);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .ratings-container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .rating-box {
+      background-color: hsl(300, 24%, 96%);
+      padding: 15px 25px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      width: 85%;
+    }
+
+    .rating-box:nth-child(2) {
+      margin-left: 40px;
+    }
+
+    .rating-box:nth-child(3) {
+      margin-left: 80px;
+    }
+
+    .stars {
+      color: hsl(263, 80%, 52%);
+      display: flex;
+      gap: 3px;
+    }
+
+    .rating-text {
+      color: hsl(300, 43%, 22%);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .cards-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .card {
+      background-color: hsl(300, 43%, 22%);
+      color: white;
+      padding: 35px;
+      border-radius: 10px;
+      height: 230px;
+    }
+
+    .card:nth-child(2) {
+      margin-top: 20px;
+    }
+
+    .card:nth-child(3) {
+      margin-top: 40px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .card img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 20px;
+    }
+
+    .user-info h3 {
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .user-info span {
+      color: hsl(333, 80%, 67%);
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .card-text {
+      font-size: 13px;
+      line-height: 1.6;
+      color: hsl(300, 24%, 96%);
+    }
+    @media (max-width: 768px) {
+      .top-section, .cards-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .intro-text h1 {
+        font-size: 32px;
+      }
+
+      .rating-box {
+        width: 100%;
+        margin-left: 0 !important;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+      }
+
+      .card {
+        height: auto;
+        margin-top: 0; 
+      }
+    }
